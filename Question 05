@@ -1,0 +1,46 @@
+public class Calculator {
+
+    public int add(int a, int b) {
+        return a + b;
+    }
+
+    public int multiply(int a, int b) {
+        return a * b;
+    }
+
+    public int square(int a) {
+        return a * a;
+    }
+}
+    public static void main(String[] args) {
+        Calculator calc = new Calculator();
+
+        int term1 = calc.multiply(3, 4); 
+        int term2 = calc.multiply(5, 7); 
+        int sum = calc.add(term1, term2); 
+        int result = calc.square(sum); 
+
+        System.out.println("The result of the expression (3 * 4 + 5 * 7)^2 is: " + result);
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Calculator calc = new Calculator();
+
+        
+        int sumA = calc.add(4, 7); 
+        
+        int sumB = calc.add(8, 3); 
+        
+        
+        int squareA = calc.square(sumA); 
+        
+        int squareB = calc.square(sumB); 
+        
+        
+        int finalResult = calc.add(squareA, squareB);
+
+        System.out.println("The result of (4+7)^2 + (8+3)^2 is: " + finalResult);
+    }
+}
